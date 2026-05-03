@@ -1,0 +1,17 @@
+# Build
+build/
+*.o
+*.a
+*.so
+
+# Models
+*.gguf
+models/
+
+# Logs & Temp
+*.log
+temp/
+
+# IDE
+.vscode/
+.idea/
